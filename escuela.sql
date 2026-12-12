@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS escuela
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE escuela;
+
+CREATE TABLE IF NOT EXISTS alumnos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(100) NOT NULL,
+  apellido VARCHAR(100) NOT NULL,
+  edad INT NOT NULL
+);

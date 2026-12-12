@@ -1,5 +1,8 @@
 package ejerBD;
 
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
 import java.util.Scanner;
 
 public class Modificar {
@@ -20,7 +23,8 @@ public class Modificar {
             System.out.print("ingrese el codigo del alumno a modificar: ");
             cod = entrada.nextInt();
 
-            ps= conexion.prepareStatement("select * from alumnos where id=?"+cod);
+            ps= conexion.prepareStatement("select * from alumnos where id=?");
+            ps.setInt(1, cod);
             rs=ps.executeQuery();
             
             if(rs.next()){
@@ -43,12 +47,14 @@ public class Modificar {
                 ps.setInt(3, edad);
                 ps.setInt(4, cod);
                 resultados=ps.executeUpdate();
+            }
+            else{
+                System.out.println("No existe el registro");
+            }
+            conexion.close();
         }
-        else{
-            System.out.println("No existe el registro");
+        catch(Exception ex){
+            System.out.println("Error: "+ex);
         }
-    }conexion.close();
-    catch(Exception ex){
-        System.out.println("Error: "+ex);
     }
 }

@@ -1,9 +1,10 @@
 package ejerBD;
 
-public class main{
+public class Main{
     public static void main(String[]args){
         Menu menu = new Menu();
         Leer leer = new Leer();
+        Ingresar ingresar = new Ingresar();
         Modificar modificar = new Modificar();
 
         int op=0;
@@ -15,7 +16,8 @@ public class main{
                     break;
                 }
                 case 2:{
-                break;
+                    ingresar.ingresarDatos();
+                    break;
                 }    
                 case 3:{
                     modificar.mod();

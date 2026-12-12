@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Ejecutar Main",
+            "request": "launch",
+            "mainClass": "ejerBD.Main",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/mysql-connector-j.jar"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}

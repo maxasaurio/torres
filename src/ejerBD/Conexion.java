@@ -1,11 +1,11 @@
 package ejerBD;
-import com.mysql.jdbc.Connection;
+import java.sql.Connection;
 import java.sql.DriverManager;
 
 
 
-public class conexion {
-    public static final String URL="jdbc:mysql://localhost:3306/escuela";
+public class Conexion {
+    public static final String URL="jdbc:mysql://localhost:3306/escuela?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
     public static final String usuario="root";
     public static final String contraseña="";
 
@@ -13,8 +13,8 @@ public class conexion {
         Connection conexion = null;
 
         try{
-            class.forName("com.mysql.jdbc.Driver");
-            conexion=(Connection)DriverManager.getConnection(URL,usuario,contraseña);
+            Class.forName("com.mysql.cj.jdbc.Driver");
+            conexion=DriverManager.getConnection(URL,usuario,contraseña);
         }catch(Exception ex){
             System.out.println("Error: "+ex);
         }
