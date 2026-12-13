@@ -1,6 +1,6 @@
 package ejerBD;
 
-import java.sql.Connection;
+import java.sql.Connection;//me va a pedir importar los diferentes cintroladores de la base de datos
 import java.sql.PreparedStatement;
 import java.util.Scanner;
 

@@ -7,8 +7,8 @@ public class Menu{
 
     public int elegir(){
         Scanner entrada = new Scanner(System.in);
-
-        System.out.println("");
+        //muestra el menu, le pido que ingrese una opcion y me la retorna
+        System.out.println("");//espacio en blanco
         System.out.println("\t. :.: MENU :.:");
         System.out.println("1. mostrar datos");
         System.out.println("2. ingresar datos");

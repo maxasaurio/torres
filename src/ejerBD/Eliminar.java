@@ -1,9 +1,9 @@
 package ejerBD;
 
-import java.sql.Connection;          // Representa la conexión con la base de datos
-import java.sql.PreparedStatement;   // Permite preparar consultas SQL con parámetros (?)
-import java.sql.ResultSet;           // Guarda los resultados de un SELECT
-import java.util.Scanner;            // Permite leer lo que se escribe por consola
+import java.sql.Connection;     //me va a pedir importar los diferentes cintroladores de la base de datos    
+import java.sql.PreparedStatement;   
+import java.sql.ResultSet;           
+import java.util.Scanner;            
 
 public class Eliminar {
 
@@ -14,7 +14,9 @@ public class Eliminar {
     public void elim(){
         Scanner entrada = new Scanner(System.in);
 
+        //sirve para ingresar consultas
         PreparedStatement ps;
+        //se utilzaa cuando mi consulta devuelve algo
         ResultSet rs;
 
         int cod, resultado;   // cod: id del alumno / resultado: filas eliminadas
