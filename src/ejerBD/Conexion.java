@@ -23,7 +23,7 @@ public class Conexion {
             Class.forName("com.mysql.cj.jdbc.Driver");
             //en el obejto conexion le asigno el drive manager el getConnection con la url, usuario y contraseña
             //devolviendo un string, nota personal si falla se que fue el  (Connection)
-            conexion=(Connection) DriverManager.getConnection(URL,usuario,contraseña);
+            conexion=DriverManager.getConnection(URL,usuario,contraseña);
 
         //si hubo algun error lo guarda en ex y me lo muestra en pantalla
         }catch(Exception ex){
